@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ilyass Flooring Construction Company | Epoxy &amp; Micro Cement KSA</title>
+<style>
+:root{--bg:#f4f1ec;--fg:#16181d;--card:#ffffffcc;--acc:#c8963e;--mut:#5b6068;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0f13;--fg:#f1eee8;--card:#181b22cc;--mut:#a3a7b0}}
+:root[data-theme="dark"]{--bg:#0d0f13;--fg:#f1eee8;--card:#181b22cc;--mut:#a3a7b0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI',system-ui,Arial,sans-serif;line-height:1.6}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;backdrop-filter:blur(12px);background:var(--card)}
+nav b{color:var(--acc);letter-spacing:1px}nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-size:14px}
+main{position:relative;z-index:2}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:90px 6vw}
+h1{font-size:clamp(2.4rem,7vw,5rem);margin:0 0 10px;line-height:1.05}h1 span{color:var(--acc)}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 24px}
+p.lead{max-width:560px;color:var(--mut);font-size:1.15rem}
+.btn{display:inline-block;margin:18px 12px 0 0;padding:14px 28px;border-radius:40px;background:var(--acc);color:#111;font-weight:700;text-decoration:none}
+.btn.o{background:none;border:2px solid var(--acc);color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);backdrop-filter:blur(10px);border:1px solid #8883;border-radius:20px;padding:28px;transition:transform .3s}
+.card:hover{transform:translateY(-8px) rotateX(4deg)}
+.card h3{color:var(--acc);margin-top:0}
+.num{font-size:2.6rem;font-weight:800;color:var(--acc)}
+footer{position:relative;z-index:2;text-align:center;padding:30px;background:var(--card);color:var(--mut);font-size:14px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:6;background:#25d366;color:#fff;padding:14px 20px;border-radius:40px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px #0005}
+@media(max-width:600px){nav a.h{display:none}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<nav><b>ILYASS FLOORING</b><div><a class="h" href="#services">Services</a><a class="h" href="#why">Why us</a><a href="#contact">Contact</a></div></nav>
+<main>
+<section id="home">
+<h1>Floors built to<br><span>last &amp; impress.</span></h1>
+<p class="lead">Ilyass Flooring Construction Company delivers premium epoxy and micro cement flooring and construction across Saudi Arabia.</p>
+<div><a class="btn" href="https://wa.me/966500744690" target="_blank" rel="noopener">Get a free quote</a><a class="btn o" href="#services">Our services</a></div>
+</section>
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card"><h3>Epoxy Flooring</h3><p>Seamless, glossy, chemical-resistant floors for warehouses, showrooms, garages and homes.</p></div>
+<div class="card"><h3>Micro Cement</h3><p>Modern, smooth decorative finish for floors, walls and bathrooms with a luxury concrete look.</p></div>
+<div class="card"><h3>Construction</h3><p>Reliable building and finishing works delivered on time, with quality workmanship.</p></div>
+</div>
+</section>
+<section id="why">
+<h2>Why Choose Us</h2>
+<div class="grid">
+<div class="card"><div class="num">100%</div><p>Quality materials and clean finishing</p></div>
+<div class="card"><div class="num">KSA</div><p>Projects across the Kingdom</p></div>
+<div class="card"><div class="num">Fast</div><p>On-time delivery, fair pricing</p></div>
+</div>
+</section>
+<section id="contact">
+<h2>Let's build your floor</h2>
+<p class="lead">Message us on WhatsApp with your project details and location for a quick quote.</p>
+<div><a class="btn" href="https://wa.me/966500744690" target="_blank" rel="noopener">WhatsApp: 0500744690</a><a class="btn o" href="mailto:constructionflooring8@gmail.com">constructionflooring8@gmail.com</a></div>
+</section>
+</main>
+<footer>&copy; Ilyass Flooring Construction Company, Saudi Arabia</footer>
+<a class="wa" href="https://wa.me/966500744690" target="_blank" rel="noopener">WhatsApp</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var cv=document.getElementById('c');
+try{
+var R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+var mob=innerWidth<700;R.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(55,1,.1,100);C.position.z=9;
+S.add(new THREE.AmbientLight(0xffffff,.6));
+var L=new THREE.PointLight(0xffd9a0,1.4,50);L.position.set(5,6,8);S.add(L);
+var G=new THREE.Group();S.add(G);
+var cols=[0xc8963e,0x8a8f98,0x2e3440,0xd9d4c7,0x3a6ea5];
+var geo=new THREE.BoxGeometry(1.6,.18,1.6),n=mob?14:28,tiles=[];
+for(var i=0;i<n;i++){
+var m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:cols[i%5],metalness:.5,roughness:.25}));
+m.position.set((Math.random()-.5)*14,(Math.random()-.5)*10,(Math.random()-.5)*8-2);
+m.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);
+m.userData={s:.2+Math.random()*.5};G.add(m);tiles.push(m);}
+var ring=new THREE.Mesh(new THREE.TorusKnotGeometry(1.6,.45,mob?80:160,16),new THREE.MeshStandardMaterial({color:0xc8963e,metalness:.8,roughness:.2}));
+ring.position.x=mob?0:3;G.add(ring);
+var mx=0,my=0;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function rs(){R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()}
+addEventListener('resize',rs);rs();
+var t=0;(function a(){requestAnimationFrame(a);t+=.008;
+var sc=scrollY/Math.max(1,document.body.scrollHeight-innerHeight);
+ring.rotation.x=t+sc*6;ring.rotation.y=t*.7+sc*4;
+ring.position.y=-sc*3;ring.position.x=(mob?0:3)-sc*(mob?0:6);
+tiles.forEach(function(m){m.rotation.x+=.003*m.userData.s;m.rotation.y+=.004*m.userData.s});
+G.rotation.y+=(mx*.6-G.rotation.y)*.05;G.rotation.x+=(my*.4-G.rotation.x)*.05;
+C.position.z=9-sc*3;R.render(S,C)})();
+}catch(e){cv.style.display='none';document.body.style.background='linear-gradient(135deg,#1c1f26,#c8963e55)'}
+})();
+</script>
+</body>
+</html>
